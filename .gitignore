@@ -1,0 +1,136 @@
+# EatWise / Flutter project
+
+# ---------------------------------------------------------------------------
+# OS / editor noise
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.history/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+# Keep this commented if you intentionally share launch/tasks settings.
+# .vscode/
+
+# Logs
+*.log
+flutter_*.log
+
+# ---------------------------------------------------------------------------
+# Dart / Flutter / Pub
+# ---------------------------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+pubspec.lock.tmp
+
+# Generated docs / coverage
+**/doc/api/
+coverage/
+
+# Flutter build outputs
+build/
+**/build/
+
+# Flutter symbolication / obfuscation outputs
+app.*.symbols
+app.*.map.json
+
+# ---------------------------------------------------------------------------
+# Android
+# ---------------------------------------------------------------------------
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/app/*.apk
+android/app/*.aab
+android/app/outputs/
+
+# Signing material: never commit release keys or credentials.
+*.jks
+*.keystore
+key.properties
+android/key.properties
+android/app/key.properties
+
+# ---------------------------------------------------------------------------
+# iOS / macOS
+# ---------------------------------------------------------------------------
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcodeproj/xcuserdata/
+ios/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/.symlinks/
+macos/Runner.xcworkspace/xcuserdata/
+macos/Runner.xcodeproj/xcuserdata/
+macos/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Xcode build/cache
+DerivedData/
+*.xcuserstate
+
+# ---------------------------------------------------------------------------
+# Linux / Windows generated plugin/build artifacts
+# ---------------------------------------------------------------------------
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# ---------------------------------------------------------------------------
+# Web
+# ---------------------------------------------------------------------------
+web/.dart_tool/
+
+# ---------------------------------------------------------------------------
+# Local app data, secrets, and backups
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+*.bak
+*.backup
+*.tmp
+
+# Supabase / API credentials should live in app settings, not in Git.
+supabase/.branches/
+supabase/.temp/
+supabase/.env
+
+# ---------------------------------------------------------------------------
+# Project-specific generated deliverables
+# ---------------------------------------------------------------------------
+*.apk
+*.aab
+*.ipa
+*.app
+*.xcarchive
+
+# Keep generated source that is part of the app build checked in unless the
+# team decides to require build_runner in CI. In this repo app_database.g.dart
+# is intentionally not ignored.
